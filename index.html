@@ -16,10 +16,16 @@
   #viewer img { width: 100%; height: auto; margin: 64px 0 16px 0; }
   #back { display: none; position: fixed; top: 10px; left: 10px; z-index: 11; border: 0; border-radius: 8px; padding: 12px 18px; font-size: 18px; font-weight: 700; background: #fff; color: #111; }
   #back.on { display: block; }
+  .legend { font-size: 13px; color: #222; margin: 0 8px 10px; text-align: center; line-height: 1.6; }
+  .legend span.i { display: inline-block; white-space: nowrap; margin: 0 6px; }
+  .tri { display: inline-block; width: 0; height: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-top: 11px solid; vertical-align: middle; margin-right: 4px; }
+  .tri.r { border-top-color: #E53935; } .tri.b { border-top-color: #1E40FF; }
+  .half { display: inline-block; vertical-align: middle; margin-right: 4px; }
 </style>
 </head>
 <body>
 <h1>NDC409 / NDC384 WS Report<span class="period">1 Jan 2027 07:11 ~ 2 Jan 2027 07:09 (SGT)</span></h1>
+<div class="legend">Span Status arrows: <span class="i"><span class="tri r"></span>Red = Actual</span><span class="i"><span class="tri b"></span>Blue = Plan</span><span class="i"><svg class="half" width="12" height="11" viewBox="0 0 12 11"><polygon points="0,0 6,0 6,11" fill="#E53935"/><polygon points="6,0 12,0 6,11" fill="#1E40FF"/></svg>Half red / half blue = Actual and Plan in the same section</span></div>
 <a href="images/map.jpg"><img src="images/map.jpg" alt="Map"></a>
 <a href="images/span-409a.png"><img src="images/span-409a.png" alt="409A Span Status"></a>
 <a href="images/span-409b.png"><img src="images/span-409b.png" alt="409B Span Status"></a>
